@@ -1,5 +1,8 @@
 
 # STUDENT EARLY STRESS DETECTION
+
+<img width="227" height="164" alt="STRESS IMAGE" src="https://github.com/user-attachments/assets/d529b148-bbbf-4138-9883-f3090416c7da" />
+
 ## Data Analytics Project
 
 ### 1. Project Overview
