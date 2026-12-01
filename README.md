@@ -184,3 +184,5 @@ The findings provide a foundation for early stress identification, student couns
 **Analysis Techniques:** Pivot Tables, Correlation Analysis, Regression Analysis
 
 **Primary Goal:** Early identification and analysis of student stress patterns.
+
+I amopen to collaborate on Data Analysis, Statistical Analysis and Visualization related Projects. You can reach me via email: ukemesen1@gmail.com
