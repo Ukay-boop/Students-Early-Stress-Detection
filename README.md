@@ -185,4 +185,4 @@ The findings provide a foundation for early stress identification, student couns
 
 **Primary Goal:** Early identification and analysis of student stress patterns.
 
-I amopen to collaborate on Data Analysis, Statistical Analysis and Visualization related Projects. You can reach me via email: ukemesen1@gmail.com
+I am open to collaborate on Data Analysis, Statistical Analysis and Visualization related Projects. You can reach me via email: ukemesen1@gmail.com
